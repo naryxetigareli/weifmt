@@ -1,0 +1,9 @@
+[package]
+name = "weifmt"
+version = "0.1.0"
+edition = "2021"
+authors = ["Joris Hartmann"]
+license = "MIT"
+description = "Format wei amounts as exact ether strings."
+
+[dependencies]
