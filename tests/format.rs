@@ -29,6 +29,11 @@ fn parses_decimal_ether_without_floats() {
 }
 
 #[test]
+fn parses_smallest_unit_back() {
+    assert_eq!(parse_ether("0.000000000000000001"), Ok(1));
+}
+
+#[test]
 fn rejects_bad_decimal_input() {
     assert_eq!(parse_ether(""), Err(ParseError::Empty));
     assert_eq!(parse_ether("1.2.3"), Err(ParseError::InvalidCharacter));
